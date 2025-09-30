@@ -1,0 +1,14 @@
+---
+title: "Projects"
+---
+
+## Current projects
+
+### Data integration for official statistics
+Short description of goals, your role, and outcomes.
+
+### Fair evaluation of ML methods
+How do we compare models fairly? Describe metrics, datasets, and findings.
+
+## Student projects (selected)
+- Title — 2 lines on scope, methods, and results.

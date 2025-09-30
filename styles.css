@@ -1,0 +1,89 @@
+/* Minimal tweaks for a clean academic look */
+h1, h2, h3 { letter-spacing: 0.2px; }
+.navbar { box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+.page-footer { font-size: 0.875rem; }
+
+/* Make the Trestles about image a perfect circle */
+.quarto-about-trestles .about-image {
+  width: 350px !important;
+  height: 350px !important;     /* square container */
+  border-radius: 50% !important;   /* <- circle mask */
+  overflow: hidden !important;      /* <- clip the image to the circle */
+}
+
+/* Fill the container; no rounding needed here */
+.quarto-about-trestles .about-image img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;       /* override bootstrap */
+  object-fit: cover !important;     /* crop instead of stretch */
+  border-radius: 0 !important;      /* let the container do the rounding */
+  display: block;
+}
+
+/* Optional: smaller on phones */
+@media (max-width: 600px) {
+  .quarto-about-trestles .about-image {
+    width: 160px !important;
+    height: 160px !important;
+  }
+}
+
+/* Align navbar items to the left */
+.navbar-nav {
+  margin-left: 1rem;   /* some spacing after the title */
+  margin-right: auto;  /* push them left */
+}
+
+/* Navbar background */
+.navbar {
+  background-color: #064635 !important;   /* dark emerald green */
+}
+
+/* Navbar brand (site title) color */
+.navbar .navbar-brand {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Navbar links */
+.navbar .nav-link {
+  color: #f8f9fa !important;             /* light gray/white */
+}
+
+.navbar .nav-link:hover {
+  color: #FFD700 !important;             /* golden yellow highlight */
+}
+
+/* Slightly enlarge icons and tighten spacing */
+.about-links .about-link { font-size: 1.05rem; margin-right: .6rem; }
+
+/* Keep the left card nicely sized */
+.about-entity { max-width: 400px; }
+
+/* A touch more breathing room between card and content on wide screens */
+@media (min-width: 992px) {
+  .about-page .content { padding-left: 1.25rem; }
+}
+
+.pub-btn {
+  display: inline-block;
+  padding: .25rem .4rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: inherit;  
+  border: 1px solid currentColor;
+  line-height: 0.8;
+  border-radius: 0.2rem;                  /* rounded corners */
+  background-color: transparent;
+  text-decoration: none;
+  margin-left: 0.25rem;
+}
+
+
+.pub-btn:hover {
+  background-color: var(--bs-body-color, #212529); /* freeze text color at rest */
+  border-color: var(--bs-body-color, #212529);
+  color: #fff;                                     /* flip text to white */
+  text-decoration: none;
+}

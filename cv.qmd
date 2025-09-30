@@ -1,0 +1,13 @@
+---
+title: "CV"
+---
+
+You can link a PDF CV and add a short HTML version below.
+
+- **Download my CV (PDF)**: [CV.pdf](files/CV.pdf)
+
+## Snapshot
+- Education: ...
+- Positions: ...
+- Grants & Awards: ...
+- Service: ...

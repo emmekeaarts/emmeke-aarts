@@ -1,0 +1,9 @@
+---
+title: "Test 2025"
+bibliography: bib-by-year/2025.bib
+nocite: |
+  @*
+---
+
+::: {#refs}
+:::

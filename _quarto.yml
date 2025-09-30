@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Emmeke Aarts - Researcher and Statistician"
+  description: "Professional profile: research, publications, talks, and software."
+ # favicon: files/favicon.png
+  navbar:
+    right:
+      - text: About
+        href: about.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+  repo-url: https://github.com/your-username/your-repo
+#  repo-actions: [source, issue]
+  page-footer:
+    left: "Copyright 2025, Emmeke Aarts"
+    right: ""
+
+filters: [fontawesome]
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+
+bibliography: references.bib
+csl: csl/apa.csl  # optionally add a CSL file if you have one
+
+
+

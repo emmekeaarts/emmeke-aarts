@@ -1,0 +1,40 @@
+---
+title: "Emmeke Aarts"
+page-layout: full
+subtitle: Associate professor in Statistics
+affiliation: Utrecht University
+about:
+  id: about-heading
+  template: trestles
+  image: files/profile.jpg
+  links:
+    - icon: envelope
+      text: Email
+      aria-label: email
+      href: "mailto:e.aarts@uu.nl"
+    - icon: github
+      text: GitHub
+      aria-label: github
+      href: https://github.com/emmekeaarts
+    - text: "{{< fa graduation-cap >}} Scholar"
+      aria-label: google-scholar
+      href: https://scholar.google.com/citations?user=njl6rlAAAAAJ
+    - text: '<i class="fa-brands fa-orcid"></i> ORCID'
+      aria-label: orcid
+      href: https://orcid.org/0000-0002-2432-7564
+    # - icon: linkedin     # uncomment if you want
+    #   text: LinkedIn
+    #   href: https://www.linkedin.com/in/your-handle
+aliases:
+  - /about
+---
+
+:::{#about-heading}
+
+I am an **Associate Professor in statistics** at the [department of Methodology and Statistics](https://www.uu.nl/en/organisation/methodology-and-statistics) at Utrecht University, where I develop novel statistical methods for **intensive longitudinal data** — the rich, real-time information on people’s experiences and behaviours that mobile technologies now make possible. These data offer unprecedented opportunities to understand psychological processes and individual differences, but they also demand new tools. My research sits at this intersection, advancing methods that capture the dynamic richness of human functioning and open new possibilities for science and practice.
+
+My group develops tools such as **multilevel hidden Markov models** to unravel personalized psychological dynamics (e.g. mood shifts in bipolar disorder or suicidality) and collaborates with clinical partners to build real-time prediction models for health outcomes. This dual focus bridges methodological innovation with pressing clinical needs.
+
+Next to my research, I currently serve as the Director of Education of Methodology and Statistics.
+
+:::

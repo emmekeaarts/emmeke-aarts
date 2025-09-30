@@ -1,0 +1,22 @@
+---
+title: "Welcome"
+page-layout: article
+---
+
+# Hi, I'm **Your Name**
+
+I am a researcher and methodologist working at the intersection of **methodology, data science, and statistics**.
+My work focuses on research design, Bayesian inference, causal reasoning, and reproducible workflows.
+
+- 🌐 **Affiliation**: Your department / institute  
+- ✉️ **Email**: you@university.nl  
+- 🧪 **Research areas**: Bayesian methods, model evaluation, missing data, causal inference, ML fairness  
+- 💼 **Looking for**: collaborations, PhD supervision, consulting (as applicable)
+
+## Highlights
+
+- Recent paper on Bayesian model checking (2025)
+- Teaching: Research Master courses in methodology & statistics
+- Projects: Data integration for official statistics; fair ML evaluation
+
+> This site is made with **Quarto** and hosted on **GitHub Pages**.

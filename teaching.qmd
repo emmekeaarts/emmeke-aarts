@@ -1,0 +1,9 @@
+---
+title: "Teaching"
+---
+
+List your courses with a one-line description and link to syllabi or pages.
+
+- **Bayesian Statistics** — Foundations, hands-on samplers in R, and model evaluation.
+- **Psychometrics** — Latent variable models, CTT, factor analysis, IRT.
+- **Biomedical Design & Statistics** — From research questions to study design and analysis.

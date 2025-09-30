@@ -1,0 +1,132 @@
+---
+title: "Scientific Publications"
+excerpt: "A list of my scientific publications"
+---
+
+
+## Key Publications
+
+- **Aarts, E.**, Montagne, B., van der Meer, T. J., & Hagenaars, M. A. (2025). Capturing crisis dynamics: A novel personalized approach using multilevel hidden Markov modeling. *Frontiers in Psychiatry*, 15. doi:10.3389/fpsyt.2024.1501911 [Journal](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1501911/full){.pub-btn target="_blank"}
+[Code](https://zenodo.org/records/13839089){.pub-btn target="_blank"}
+
+- Mildiner Moraga, S., Bos, F. M., Doornbos, B., Bruggeman, R., van der Krieke, L., Snippe, E., & **Aarts, E.** (2024). Evidence for mood instability in patients with bipolar disorder: Applying multilevel hidden Markov modeling to intensive longitudinal ecological momentary assessment data. *Journal of Psychopathology and Clinical Science*, 133(6), 456–468. doi:10.1037/abn0000915 [Journal](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fabn0000915){.pub-btn target="_blank"}
+[Preprint](https://osf.io/preprints/psyarxiv/egp82_v1){.pub-btn target="_blank"}
+[Code](https://zenodo.org/records/8175673){.pub-btn target="_blank"}
+
+- Mildiner Moraga, S., & **Aarts, E.** (2023). Go multivariate: Recommendations on Bayesian multilevel hidden Markov models with categorical data. *Multivariate Behavioral Research*, 59(1), 17–45. doi:10.1080/00273171.2023.2205392 [Journal](https://www.tandfonline.com/doi/full/10.1080/00273171.2023.2205392){.pub-btn target="_blank"}
+[Code](https://doi.org/10.5281/zenodo.6385219){.pub-btn target="_blank"}
+[Data](http://doi.org/10.5281/zenodo.6385197){.pub-btn target="_blank"}
+
+- Moazeni, M., Numan, L., Brons, M., Houtgraaf, J., Rutten, F. H., Oberski, D. L., van Laake, L. W., Asselbergs, F. W., & **Aarts, E.** (2023). Developing a personalized remote patient monitoring algorithm: A proof-of-concept in heart failure. *European Heart Journal – Digital Health*, 4(6), 455–463. doi:10.1093/ehjdh/ztad049 [Journal](https://academic.oup.com/ehjdh/article/4/6/455/7248858){.pub-btn target="_blank"}
+[Code](https://zenodo.org/record/6951625){.pub-btn target="_blank"}
+
+- **Aarts, E.**, Verhage, M., Veenvliet, J. V., Dolan, C. V., & van der Sluis, S. (2014). A solution to dependency: Using multilevel analysis to accommodate nested data. *Nature Neuroscience*, 17(4), 491–496. doi:10.1038/nn.3648 [Journal](https://www.nature.com/articles/nn.3648){.pub-btn target="_blank"} 
+[PDF](https://research-portal.uu.nl/ws/portalfiles/portal/111880523/AM_manuscript_NN_solution_to_dependency.pdf){.pub-btn target="_blank"}
+	
+## Software 
+
+- **Aarts, E.** (2019). mHMMbayes: Multilevel Hidden Markov Models Using Bayesian Estimation [R package]. CRAN. [CRAN](https://cran.r-project.org/package=mHMMbayes){.pub-btn target="_blank"}
+[GitHub](https://github.com/emmekeaarts/mHMMbayes){.pub-btn target="_blank"}
+
+## Under Review
+
+- **Aarts E.$^*$** & Haslbeck J. M. B.$^*$ (under review). Modelling Psychological Time Series with Multilevel Hidden Markov Models: A Tutorial. 
+[Preprint](https://osf.io/preprints/psyarxiv/prm3t_v1){.pub-btn target="_blank"}
+[Code](https://github.com/jmbh/mlHMMTutorial){.pub-btn target="_blank"}
+
+- **Aarts E.$^*$** & Haslbeck J. M. B.$^*$ (under review). Modelling Psychological Time Series with Multilevel Hidden Markov Models: A Numerical Evaluation. [Preprint](https://osf.io/preprints/psyarxiv/b5mxk_v2){.pub-btn target="_blank"}
+[Code](https://github.com/emmekeaarts/Eval_mHMM_Gauss){.pub-btn target="_blank"}
+
+- Helmich, M. A.$^*$, **Aarts, E.$^*$**, Johnson, S. U., & Snippe, E. ((under review)). Revealing state changes in momentary affect during treatment for depression using hidden Markov modeling. [Preprint](https://doi.org/10.31234/osf.io/56gz4_v1){.pub-btn target="_blank"}
+[Code](https://doi.org/10.5281/zenodo.15775394){.pub-btn target="_blank"}
+[Preregistration](https://osf.io/7ykv3){.pub-btn target="_blank"}
+
+## 2025
+
+- **Aarts, E.**, Montagne, B., van der Meer, T. J., & Hagenaars, M. A. (2025). Capturing crisis dynamics: A novel personalized approach using multilevel hidden Markov modeling. *Frontiers in Psychiatry*, 15. doi:10.3389/fpsyt.2024.1501911 [Journal](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1501911/full){.pub-btn target="_blank"}
+[Code](https://zenodo.org/records/13839089){.pub-btn target="_blank"}
+
+- Scott, I., **Aarts, E.**, Wannan, C., Gao, C. X., Clark, S., Hartmann, S., Nguyen, J., Cavve, B., Hartmann, J. A., Dwyer, D., van der Tuin, S., Raposo de Almeida, E., Lin, A., Amminger, G. P., Thompson, A., Wood, S. J., Yung, A. R., van den Berg, D., McGorry, P. D., Wigman, J. T. W., & Nelson, B. (2025). Characterising symptomatic substates in individuals on the psychosis continuum: A hidden Markov modelling approach. *Psychological Medicine*, 55. doi:10.1017/s003329172500056x
+
+
+## 2024
+
+- Mildiner Moraga, S., Bos, F. M., Doornbos, B., Bruggeman, R., van der Krieke, L., Snippe, E., & **Aarts, E.** (2024). Evidence for mood instability in patients with bipolar disorder: Applying multilevel hidden Markov modeling to intensive longitudinal ecological momentary assessment data. *Journal of Psychopathology and Clinical Science*, 133(6), 456–468. doi:10.1037/abn0000915 [Journal](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fabn0000915){.pub-btn target="_blank"}
+[Preprint](https://osf.io/preprints/psyarxiv/egp82_v1){.pub-btn target="_blank"}
+[Code](https://zenodo.org/records/8175673){.pub-btn target="_blank"}
+
+- Simons, J.-W., Boverhof, B.-J., & **Aarts, E.** (2024). The influence of observation sequence features on the performance of the Bayesian hidden Markov model: A Monte Carlo simulation study. *PLOS ONE*, 19(12), e0314444. doi:10.1371/journal.pone.0314444
+
+## 2023
+
+- Hale, W. W., & **Aarts, E.** (2023). Hidden Markov model detection of interpersonal interaction dynamics in predicting patient depression improvement in psychotherapy: Proof-of-concept study. *Journal of Affective Disorders Reports*, 14, 100635. doi:10.1016/j.jadr.2023.100635
+
+- Kirchherr, S.$^*$, Mildiner Moraga, S.$^*$, Coudé, G., Bimbi, M., Ferrari, P. F., **Aarts, E.$^{**}$**, & Bonaiuto, J. J.$^{**}$ (2023). Bayesian multilevel hidden Markov models identify stable state dynamics in longitudinal recordings from macaque primary motor cortex. *European Journal of Neuroscience*, 58(3), 2787–2806. doi:10.1111/ejn.16065
+
+- Mildiner Moraga, S., & **Aarts, E.** (2023). Go multivariate: Recommendations on Bayesian multilevel hidden Markov models with categorical data. *Multivariate Behavioral Research*, 59(1), 17–45. doi:10.1080/00273171.2023.2205392 [Journal](https://www.tandfonline.com/doi/full/10.1080/00273171.2023.2205392){.pub-btn target="_blank"}
+[Code](https://doi.org/10.5281/zenodo.6385219){.pub-btn target="_blank"}
+[Data](http://doi.org/10.5281/zenodo.6385197){.pub-btn target="_blank"}
+
+- Moazeni, M., Numan, L., Brons, M., Houtgraaf, J., Rutten, F. H., Oberski, D. L., van Laake, L. W., Asselbergs, F. W., & **Aarts, E.** (2023). Developing a personalized remote patient monitoring algorithm: A proof-of-concept in heart failure. *European Heart Journal – Digital Health*, 4(6), 455–463. doi:10.1093/ehjdh/ztad049 [Journal](https://academic.oup.com/ehjdh/article/4/6/455/7248858){.pub-btn target="_blank"}
+[Code](https://zenodo.org/record/6951625){.pub-btn target="_blank"}
+
+- Moazeni, M., Numan, L., Szymanski, M. K., van der Kaaij, N. P., Asselbergs, F. W., van Laake, L. W., & **Aarts, E.** (2023). Monitoring left ventricular assist device parameters to detect flow- and power-impacting complications: A proof of concept. *European Heart Journal – Digital Health*, 4(6), 488–495. doi:10.1093/ehjdh/ztad062
+
+- Numan, L., **Aarts, E.**, Ramjankhan, F., Oerlemans, M. I. F. J., van der Meer, M. G., de Jonge, N., Oppelaar, A.-M., Kemperman, H., Asselbergs, F. W., & van Laake, L. W. (2023). Soluble suppression of tumorigenicity-2 (sST2) predicts mortality and right heart failure in LVAD patients. *Journal of the American Heart Association*. doi:10.1161/JAHA.123.02982
+
+- Numan, L., Schramm, R., Oerlemans, M. I. F. J., van der Kaaij, N. P., **Aarts, E.**, Ramjankhan, F. Z., Oppelaar, A.-M., Morshuis, M., Guenther, S. P. W., Zimpfer, D., Riebandt, J., Wiedemann, D., Asselbergs, F. W., & van Laake, L. W. (2023). Survival after HeartMate 3 left ventricular assist device implantation: Real-world data from Europe. *ESC Heart Failure*, 10(4), 2754–2756. doi:10.1002/ehf2.14444
+
+- Numan, L., Zimpfer, D., Itzhaki Ben Zadok, O., **Aarts, E.**, Morshuis, M., Guenther, S. P. W., Riebandt, J., Wiedemann, D., Ramjankhan, F. Z., Oppelaar, A.-M., Ben-Gal, T., Ben-Avraham, B., Asselbergs, F. W., Schramm, R., & van Laake, L. W. (2023). Identifying patients at risk: Multi-centre comparison of HeartMate 3 and HeartWare left ventricular assist devices. *ESC Heart Failure*, 10(3), 1656–1665. doi:10.1002/ehf2.14308
+
+- Numan, L., Wösten, M., Moazeni, M., **Aarts, E.**, van der Kaaij, N. P., Fresiello, L., Asselbergs, F. W., & van Laake, L. W. (2023). Circadian rhythms in pump parameters of patients on contemporary left ventricular assist device support. *Artificial Organs*, 47(12), 1893–1897. doi:10.1111/aor.14628
+
+- Wertheim, B., **Aarts, E.**, de Roos, C., & van Rood, Y. R. (2023). The effect of eye movement desensitization and reprocessing (EMDR) on abdominal pain in patients with irritable bowel syndrome (IBS): A study protocol for a randomized controlled trial (EMDR4IBS). *Trials*, 24(1). doi:10.1186/s13063-023-07784-1
+
+## 2022
+
+- Numan, L., Moazeni, M., Oerlemans, M. I. F. J., **Aarts, E.**, van der Kaaij, N. P., Asselbergs, F. W., & van Laake, L. W. (2022). Data-driven monitoring in patients on left ventricular assist device support. *Expert Review of Medical Devices*, 19(9), 677–685. doi:10.1080/17434440.2022.2132147
+
+- Mooij, A. H., Huiskamp, G. J. M., **Aarts, E.**, Ferrier, C. H., Braun, K. P. J., & Zijlmans, M. (2022). Accurate differentiation between physiological and pathological ripples recorded with scalp-EEG. *Clinical Neurophysiology*, 143, 172–181. doi:10.1016/j.clinph.2022.08.014
+
+## 2021
+
+- Numan, L., Ramjankhan, F. Z., Oberski, D. L., Oerlemans, M. I. F. J., **Aarts, E.**, Gianoli, M., van der Heijden, J. J., de Jonge, N., van der Kaaij, N. P., Meuwese, C. L., Mokhles, M. M., Oppelaar, A.-M., de Waal, E. E. C., Asselbergs, F. W., & van Laake, L. W. (2021). Propensity score–based analysis of long-term outcome of patients on HeartWare and HeartMate 3 left ventricular assist device support. *ESC Heart Failure*, 8(2), 1596–1603. doi:10.1002/ehf2.13267
+
+- Schilder, C. M. T., Sternheim, L. C., **Aarts, E.**, van Elburg, A. A., & Danner, U. N. (2021). Relationships between educational achievement, intelligence, and perfectionism in adolescents with eating disorders. *International Journal of Eating Disorders*, 54(5), 794–801. doi:10.1002/eat.23482
+
+
+## 2020
+
+- van Passel, B., Danner, U. N., Dingemans, A. E., **Aarts, E.**, Sternheim, L. C., Becker, E. S., van Elburg, A. A., van Furth, E. F., Hendriks, G.-J., & Cath, D. C. (2020). Cognitive remediation therapy does not enhance treatment effect in obsessive-compulsive disorder and anorexia nervosa: A randomized controlled trial. *Psychotherapy and Psychosomatics*, 89(4), 228–241. doi:10.1159/000505733
+
+
+## 2019
+
+- Garandeau, C. F., Vermande, M. M., Reijntjes, A. H. A., & **Aarts, E.** (2019). Classroom bullying norms and peer status: Effects on victim-oriented and bully-oriented defending. *International Journal of Behavioral Development*, 46(5), 401–410. doi:10.1177/0165025419894722
+
+- Verharen, J. P. H., Danner, U. N., Schröder, S., **Aarts, E.**, van Elburg, A. A., & Adan, R. A. H. (2019). Insensitivity to losses: A core feature in patients with anorexia nervosa? *Biological Psychiatry: Cognitive Neuroscience and Neuroimaging*, 4(11), 995–1003. doi:10.1016/j.bpsc.2019.05.001
+
+
+## 2015
+
+- **Aarts, E.**, Dolan, C. V., Verhage, M., & van der Sluis, S. (2015). Multilevel analysis quantifies variation in the experimental effect while optimizing power and preventing false positives. *BMC Neuroscience*, 16(1). doi:10.1186/s12868-015-0228-5
+
+- **Aarts, E.**, Maroteaux, G., Loos, M., Koopmans, B., Kovačević, J., Smit, A. B., Verhage, M., & van der Sluis, S. (2015). The light spot test: Measuring anxiety in mice in an automated home-cage environment. *Behavioural Brain Research*, 294, 123–130. doi:10.1016/j.bbr.2015.06.011
+
+- Loos, M., Koopmans, B., **Aarts, E.**, Maroteaux, G., van der Sluis, S., Verhage, M., & Smit, A. B. (2015). Within-strain variation in behavior differs consistently between common inbred strains of mice. *Mammalian Genome*, 26(7–8), 348–354. doi:10.1007/s00335-015-9578-7
+
+- Remmelink, E., Loos, M., Koopmans, B., **Aarts, E.**, van der Sluis, S., Smit, A. B., & Verhage, M. (2015). A 1-night operant learning task without food restriction differentiates among mouse strains in an automated home-cage environment. *Behavioural Brain Research*, 283, 53–60. doi:10.1016/j.bbr.2015.01.020
+
+- van Someren, E. J. W., Dekker, K., Te Lindert, B. H. W., Benjamins, J. S., Moens, S., Migliorati, F., **Aarts, E.**, & van der Sluis, S. (2015). The experienced temperature sensitivity and regulation survey. *Temperature*, 3(1), 59–76. doi:10.1080/23328940.2015.1130519
+
+## 2014
+
+- **Aarts, E.**, Verhage, M., Veenvliet, J. V., Dolan, C. V., & van der Sluis, S. (2014). A solution to dependency: Using multilevel analysis to accommodate nested data. *Nature Neuroscience*, 17(4), 491–496. doi:10.1038/nn.3648 [Journal](https://www.nature.com/articles/nn.3648){.pub-btn target="_blank"} 
+[PDF](https://research-portal.uu.nl/ws/portalfiles/portal/111880523/AM_manuscript_NN_solution_to_dependency.pdf){.pub-btn target="_blank"}
+
+- Loos, M., Koopmans, B., **Aarts, E.**, Maroteaux, G., van der Sluis, S., Verhage, M., & Smit, A. B. (2014). Sheltering behavior and locomotor activity in 11 genetically diverse common inbred mouse strains using home-cage monitoring. *PLoS ONE*, 9(9), e108563. doi:10.1371/journal.pone.0108563
+
+## 2012
+
+- Maroteaux, G., Loos, M., van der Sluis, S., Koopmans, B., **Aarts, E.**, van Gassen, K., Geurts, A., Largaespada, D. A., Spruijt, B. M., Stiedl, O., Smit, A. B., & Verhage, M. (2012). High‐throughput phenotyping of avoidance learning in mice discriminates different genotypes and identifies a novel gene. *Genes, Brain and Behavior*, 11(7), 772–784. doi:10.1111/j.1601-183x.2012.00820.x
+
